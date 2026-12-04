@@ -8,4 +8,4 @@
 <img width="45%" alt="timerikal" src="https://github.com/user-attachments/assets/8bc66a48-cb72-4c98-b184-df40a1cc213b" />
 
 ### & smithen
-<img width="1613" height="73" alt="image" src="https://github.com/user-attachments/assets/ff08677d-8946-48b8-bce5-1900da81a5ac" />
+<img width="1624" height="217" alt="image" src="https://github.com/user-attachments/assets/d178fab7-29cb-47ea-acb9-95d9a100204a" />
